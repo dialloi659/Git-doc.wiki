@@ -14,7 +14,6 @@ git push -u origin master
 `git branch -M master`
 `git push -u origin master`
 
-## Draft
 ## Create local and remote branch----
 ### create new branch and move in
 `git checkout -b my_new_branch`
